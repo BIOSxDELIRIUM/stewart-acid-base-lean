@@ -1,0 +1,14 @@
+name = "stewart_kernel"
+version = "0.1.0"
+defaultTargets = ["VerClinStewartGuardrail", "VerClinStewart"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "VerClinStewartGuardrail"
+
+[[lean_lib]]
+name = "VerClinStewart"

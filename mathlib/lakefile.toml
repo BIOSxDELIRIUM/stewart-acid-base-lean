@@ -1,0 +1,26 @@
+name = "stewart_acidbase_cert"
+version = "0.2.0"
+defaultTargets = ["StewartEquilibrium", "ExtendedTheorems", "SensitivityTheorems", "Certificates"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+warningAsError = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "StewartEquilibrium"
+
+[[lean_lib]]
+name = "ExtendedTheorems"
+
+[[lean_lib]]
+name = "SensitivityTheorems"
+
+[[lean_lib]]
+name = "Certificates"
