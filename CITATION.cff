@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these formal specifications, proofs or verification code, please cite this research artifact."
+title: "Stewart acid-base equilibrium in Lean 4"
+type: software
+authors:
+  - name: "BIOS × Delirium Research Lab"
+repository-code: "https://github.com/BIOSxDELIRIUM/stewart-acid-base-lean"
+abstract: "Formal mathematics for the textbook Stewart model of blood-plasma acid-base chemistry. Research code; not a medical device, not clinically validated and not for patient care."
+keywords:
+  - Lean 4
+  - formal verification
+  - acid-base equilibrium
+  - mathematical modeling
